@@ -8,4 +8,7 @@ Imposto il numero dei Width Segments e Length Segments a 2, per facilitare la cr
 https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/2.png
 Successivamente collego i i vertici inferiori dei lati verticali al vertice della faccia inferiore del parallelepipedo. 
 
-3) 
+3) Utilizzo il comando Shell con un "Inner Amout" pari a 1,7 circa per dare spessore al lavandino.
+https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/3.png
+
+4) https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/4.png
