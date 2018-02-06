@@ -11,4 +11,8 @@ Successivamente collego i i vertici inferiori dei lati verticali al vertice dell
 3) Utilizzo il comando Shell con un "Inner Amout" pari a 1,7 circa per dare spessore al lavandino.
 https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/3.png
 
-4) https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/4.png
+4) Per creare il foro e la sua copertura ho utilizzato Swift Loop per aggiungere altri edges che passassero dal vertice centrale, in questo modo il foro avrà più lati e sarà più comodo da modificare per renderlo circolare. Successivamente utilizzo il comando Chamfer applicandolo sul vertice centrale e creo così il foro. Lo estrudo con Extrude ed aggiungo un Loop alla parte estrusa utilizzando Swift Loop. Estrudo quest'ultima parte verso l'esterno. 
+https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/4.png
+
+5) Applico Turbosmooth
+https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/5.png
