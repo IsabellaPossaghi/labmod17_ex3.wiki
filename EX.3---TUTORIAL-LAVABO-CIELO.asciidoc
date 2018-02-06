@@ -1,0 +1,11 @@
+**TUTORIAL LAVABO CIELO**
+
+1) Come prima cosa ho creato un Box utilizzando come riferimento le unità di misura del sito dell'arredo. 
+https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/1.png
+Imposto il numero dei Width Segments e Length Segments a 2, per facilitare la creazione successiva del foro del lavandino per lo scarico dell'acqua.
+
+2) Incomincio a creare gli spigoli arrotondati del lavandino: elimino la faccia superiore del parallelepipedo ed utilizzo il comando Chamfer sui 4 lati verticali, in questo modo i gli angoli verranno molto smussati con l'impiego del Turbosmooth.
+https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/2.png
+Successivamente collego i i vertici inferiori dei lati verticali al vertice della faccia inferiore del parallelepipedo. 
+
+3) 
