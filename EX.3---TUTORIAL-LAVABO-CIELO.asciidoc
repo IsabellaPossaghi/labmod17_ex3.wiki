@@ -1,18 +1,23 @@
 **TUTORIAL LAVABO CIELO**
 
 1) Come prima cosa ho creato un Box utilizzando come riferimento le unità di misura del sito dell'arredo. 
-https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/1.png
 Imposto il numero dei Width Segments e Length Segments a 2, per facilitare la creazione successiva del foro del lavandino per lo scarico dell'acqua.
 
+image::https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/1.png[b]
+
 2) Incomincio a creare gli spigoli arrotondati del lavandino: elimino la faccia superiore del parallelepipedo ed utilizzo il comando Chamfer sui 4 lati verticali, in questo modo i gli angoli verranno molto smussati con l'impiego del Turbosmooth.
-https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/2.png
 Successivamente collego i i vertici inferiori dei lati verticali al vertice della faccia inferiore del parallelepipedo. 
 
+image::https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/2.png[b]
+
 3) Utilizzo il comando Shell con un "Inner Amout" pari a 1,7 circa per dare spessore al lavandino.
-https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/3.png
+
+image::https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/3.png[b]
 
 4) Per creare il foro e la sua copertura ho utilizzato Swift Loop per aggiungere altri edges che passassero dal vertice centrale, in questo modo il foro avrà più lati e sarà più comodo da modificare per renderlo circolare. Successivamente utilizzo il comando Chamfer applicandolo sul vertice centrale e creo così il foro. Lo estrudo con Extrude ed aggiungo un Loop alla parte estrusa utilizzando Swift Loop. Estrudo quest'ultima parte verso l'esterno. 
-https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/4.png
+
+image::https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/4.png[b]
 
 5) Applico Turbosmooth
-https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/5.png
+
+image::https://github.com/IsabellaPossaghi/labmod17_ex3/blob/master/img/tutorial/5.png[b]
